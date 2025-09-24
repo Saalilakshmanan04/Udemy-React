@@ -1,3 +1,4 @@
+
 Udemy Clone - React Version
 I rebuilt my Udemy clone website using ReactJS.
 
@@ -42,6 +43,8 @@ Responsive UI design
 Reusable React components
 Dynamic layout using JSX
 Fully structured using React best practices
+
+
 🛠️ Tech Stack
 ReactJS
 HTML5
